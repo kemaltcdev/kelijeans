@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap');
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 3% 6%;
+    /* #0F0F10 */
+    --muted: 0 0% 96%;
+    /* #F5F5F5 */
+    --muted-foreground: 0 0% 48%;
+    /* #7A7A7A */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 3% 6%;
+    --border: 0 0% 90%;
+    /* #E5E5E5 */
+    --input: 0 0% 90%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 3% 6%;
+    --primary: 240 3% 6%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 240 3% 6%;
+    --accent: 349 96% 43%;
+    /* #D90429 */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 349 96% 43%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 240 3% 6%;
+    --radius: 0rem;
+    /* Sharp edges for editorial look */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#FFFFFF] text-[#0F0F10];
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-heading {
+    font-family: 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+}
+
+/* Custom Text Selection Color */
+::selection {
+  background-color: rgba(217, 4, 41, 0.4);
+  /* #D90429 at 40% opacity */
+  color: #0F0F10;
+  /* Keep text color readable */
+}
+
+::-moz-selection {
+  background-color: rgba(217, 4, 41, 0.4);
+  color: #0F0F10;
+}
+
+/* Toast slide-in animation */
+@keyframes slideInToast {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
